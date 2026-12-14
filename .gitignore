@@ -1,0 +1,35 @@
+# CLion / JetBrains
+.idea/
+*.iml
+
+# CMake build klasörleri
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Derlenmiş dosyalar
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+*.map
+
+# İşletim sistemi çöpleri
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Gizli bilgiler
+.env
+secrets.h
